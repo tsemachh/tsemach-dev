@@ -224,8 +224,8 @@ function page(L) {
     </div>
     <ul class="notes__list" role="list">
       ${notes.map(n => `<li class="note">
-        <p class="note__meta"><time datetime="${n.date}">${new Intl.DateTimeFormat(L.lang === 'he' ? 'he-IL' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(n.date))}</time><span>${esc(n.lang === 'he' ? L.notesLangHe : L.notesLangEn)}</span></p>
-        <h3><a href="${notesUrl}">${esc(n[L.lang].title)}</a></h3>
+        <p class="note__meta"><time datetime="${n.date}">${new Intl.DateTimeFormat(L.lang === 'he' ? 'he-IL' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(n.date))}</time><span>${esc((n.platform || 'LinkedIn') + ' · ' + (n.lang === 'he' ? L.notesLangHe : L.notesLangEn))}</span></p>
+        <h3><a href="${n.url || notesUrl}">${esc(n[L.lang].title)}</a></h3>
         <p>${esc(n[L.lang].body)}</p>
       </li>`).join('\n      ')}
     </ul>

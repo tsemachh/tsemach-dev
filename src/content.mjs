@@ -66,6 +66,23 @@ export const projects = [
     },
   },
   {
+    id: 'makeitdos',
+    group: 'now',
+    url: 'https://makeitdos.tsemach.dev/',
+    shot: 'makeitdos',
+    stack: ['Cloudflare Workers', 'Durable Objects', 'React'],
+    he: {
+      hook: 'הבן שלי ביקש משחק ממים. לא עשיתי לו וייב קודינג, עשיתי לו וייב ארכיטקטורה. ערב אחד מתכנון לאתר חי, 0$ בחודש.',
+      title: 'מייקאיטדוס',
+      body: 'משחק מסיבה מרובה משתתפים בעברית על הסקיצות של אנדרדוס. נכנסים עם קישור, כותבים כיתוב על תמונה, וכולם מצביעים באותו רגע: בטר, דוס או אנדר.',
+    },
+    en: {
+      hook: 'My son asked for a meme game. I didn’t vibe code it, I vibe-architected it. One evening from plan to a live site, $0 a month.',
+      title: 'Make it Dos',
+      body: 'A Hebrew multiplayer party game built on Anderdos sketches. Join with a link, write a caption on a still, and everyone votes at the same moment.',
+    },
+  },
+  {
     id: 'luach',
     group: 'now',
     url: 'https://luach.tsemach.dev/',
@@ -198,32 +215,47 @@ export const career = [
     he: { title: 'ביטוח לאומי · ארכיטקט פתרונות', body: 'העברתי את "תבל" למיקרו-שירותים עם Spring Boot וענן, למערכת שמשרתת מיליוני אזרחים, ושיניתי את חוויית הפיתוח של יותר מ-100 מפתחים.' },
     en: { title: 'National Insurance Institute · Solutions architect', body: 'Moved Tevel to microservices with Spring Boot and the cloud, serving millions of citizens, and changed the developer experience for over 100 developers.' } },
   { level: 4, years: { he: '2022–היום', en: '2022–now' },
-    he: { title: 'שפינג · ארכיטקט ראשי', body: 'פלטפורמות תוכן וארגוניות ללקוחות, מהרעיון ועד הייצור. ארכיטקטורת מוצר IAST ב-Checkmarx, תרומה לקוד של Payload, מערכת ארכוב Web ארגונית מאפס, וחניכת ג׳וניורים.' },
-    en: { title: 'Shefing · Chief Architect', body: 'Enterprise and content platforms for clients, from concept to production. IAST product architecture at Checkmarx, contributions to Payload, a corporate web-archiving system built from nothing, and mentoring juniors.' } },
+    he: { title: 'שפינג · ארכיטקט ראשי', body: 'פלטפורמות תוכן וארגוניות ללקוחות, מהרעיון ועד הייצור. ארכיטקטורת מוצר אבטחה (IAST) בענן, תרומה לקוד של Payload, מערכת ארכוב Web ארגונית מאפס, וחניכת ג׳וניורים.' },
+    en: { title: 'Shefing · Chief Architect', body: 'Enterprise and content platforms for clients, from concept to production. architecture of a cloud security (IAST) product, contributions to Payload, a corporate web-archiving system built from nothing, and mentoring juniors.' } },
 ];
 
 // מה שכתבתי ב-LinkedIn
 export const notes = [
-  { date: '2026-11-03', lang: 'en',
+  { date: '2026-12-14', lang: 'en', url: 'https://www.linkedin.com/feed/update/urn:li:activity:7538202141815934976/',
+    he: { title: 'לא כל דף שווה', body: 'כלי למידה מתייחסים לכל דף אותו דבר, אבל התוכן לא אותו דבר. LX: ממשק שמשתנה לפי הקושי של החומר, כמו שאני בונה בדף צמח.' },
+    en: { title: 'Not every page is equal', body: 'Learning tools treat every page the same, but content isn’t the same. LX: an interface that adapts to how hard the material is, as I’m building on daf.tsemach.dev.' } },
+  { date: '2026-12-13', lang: 'he', platform: 'Facebook', url: 'https://www.facebook.com/groups/cladue/permalink/1564483649071615/',
+    he: { title: 'לפטופ בן 15 חזר לחיים', body: 'בלי אינטרנט, בלי סאונד ובלי Wi-Fi, בדרך לפח. טלפון ב-USB לאינטרנט, Claude Code CLI ומעקות בטיחות, והכול חזר לעבוד. כ-90 אלף צפיות בקהילת קלוד הישראלית.' },
+    en: { title: 'A 15-year-old laptop, back to life', body: 'No internet, no sound, no Wi-Fi, headed for the trash. USB-tethered phone, Claude Code CLI and guardrails, and everything worked again. About 90K views in the Israeli Claude community.' } },
+  { date: '2026-12-10', lang: 'en', url: 'https://www.linkedin.com/feed/update/urn:li:activity:7536683062722732033/',
+    he: { title: 'וייב ארכיטקטורה, לא וייב קודינג', body: 'הבן שלי ביקש משחק ממים. וייב קודינג היה נותן דמו בשעה; ארכיטקטורה נתנה אתר חי ומרובה משתתפים בערב אחד, ב-0$ בחודש.' },
+    en: { title: 'Vibe-architected, not vibe-coded', body: 'My son asked for a meme game. Vibe coding would have given a demo in an hour; architecture gave a live multiplayer site in one evening, at $0 a month.' } },
+  { date: '2026-12-09', lang: 'en', url: 'https://www.linkedin.com/feed/update/urn:li:activity:7536387165858111488/',
+    he: { title: 'כמה זמן השרת שלכם עולה?', body: 'פעם 30 דקות עלייה לשרת מקומי היו בעיית חוויית מפתח. היום, עם Lambda, Cloud Run ו-Workers, זמן עלייה הוא חוויית המשתמש.' },
+    en: { title: 'How long does your server take to start?', body: 'A 30-minute local server start used to be a developer-experience problem. With Lambda, Cloud Run and Workers, startup time is now the user experience.' } },
+  { date: '2026-11-25', lang: 'en', url: 'https://www.linkedin.com/feed/update/urn:li:activity:7531276297935962112/',
+    he: { title: 'האם ה-spec מעודכן?', body: 'מתחילים עם מפרט ברור, ואז מגיעים תיקונים ושינויים קטנים. שאלה כנה: איך שומרים על מפרט ודרישות מסונכרנים עם הקוד?' },
+    en: { title: 'Is the spec up to date?', body: 'You start with a clear spec, then fixes and quick changes keep arriving. An honest question: how do you keep specs and requirements in sync with the code?' } },
+  { date: '2026-11-24', lang: 'en', url: 'https://www.linkedin.com/feed/update/urn:li:activity:7530881892959817728/',
+    he: { title: 'איטיים ב-5 שניות, בכל דף', body: 'כל מיקרו-פרונטאנד היה מהיר לבד, והאפליקציה לא. כשכל הדפים איטיים באותה מידה, הבעיה היא במה שכולם משלמים בעלייה.' },
+    en: { title: 'Five seconds slow, on every page', body: 'Each micro-frontend was fast on its own; the app wasn’t. When every page is equally slow, the problem is in what all of them pay for at startup.' } },
+  { date: '2026-11-12', lang: 'en', url: 'https://www.linkedin.com/feed/update/urn:li:activity:7526533305199042560/',
+    he: { title: '"אלה שגיאות טובות"', body: 'השגיאות שלמדנו להתעלם מהן, השלבים שאף אחד לא כתב. המלכודת של חוויית מפתח: מי שחי איתה כבר שילם עליה פעם אחת.' },
+    en: { title: '“Those are good errors”', body: 'The errors we learned to ignore, the setup steps nobody wrote down. The trap of developer experience: the people who live with it already paid for it once.' } },
+  { date: '2026-11-09', lang: 'en', url: 'https://www.linkedin.com/feed/update/urn:li:activity:7525476115789041664/',
+    he: { title: 'האדם היה הדבק בין השלבים', body: 'עכשיו הדבק הוא צוואר הבקבוק. המבחן פשוט: האם שער יכול לסרב לתוצר שלכם? אם לא, לא הגדרתם כוונה.' },
+    en: { title: 'The human was the glue between steps', body: 'Now the glue is the bottleneck. The test is simple: can a gate refuse your artifact? If not, you haven’t specified intent.' } },
+  { date: '2026-11-02', lang: 'en', url: 'https://www.linkedin.com/feed/update/urn:li:activity:7522920915014217728/',
     he: { title: 'הפייפליין הוא משפך, לא חומה', body: 'CI הוא המקום שבו המהירות מתה, כי הוא גדל בהצטברות ולא בתכנון. שבעה עקרונות לחוויית מפתח: בדיקות זולות מוקדם, חסימה רק על סיכון חדש, וכל שלב עונה על שאלה אחת.' },
     en: { title: 'The pipeline is a funnel, not a wall', body: 'CI is where velocity goes to die, because it grows by accretion instead of design. Seven principles for developer experience: cheap checks early, block only on new risk, and each stage answers one question.' } },
-  { date: '2026-10-04', lang: 'he',
-    he: { title: 'קלוד מול שפה בת 1700 שנה', body: 'איך בניתי עם Opus 5.5 דפי חזרה לדף היומי: הגדרת מוצר, ארכיטקטורה וסוכנים שבודקים את מה שאני פחות מבין.' },
-    en: { title: 'Claude vs. a 1,700-year-old language', body: 'Building Daf Yomi review pages with Opus 5.5: product definition, architecture, and agents that check what I understand less.' } },
-  { date: '2026-09-15', lang: 'en',
-    he: { title: 'Git או מסד נתונים?', body: 'רוב האפליקציות הן תוכן, ממשק ניהול ואפליקציה לצרכן. השאלה היא איפה אתם בדרך, ומה עולה הצעד הבא. Sveltia מול Payload.' },
-    en: { title: 'Git or a database?', body: 'Most apps are content, an admin over it, and a consumer app. The question is where you are on that path, and what the next step costs. Sveltia vs. Payload.' } },
-  { date: '2026-09-15', lang: 'he',
-    he: { title: 'המודל לא עומד לדין', body: 'אפשר להאציל למודל כתיבה, ניתוח והצעות. את האחריות אי אפשר להאציל.' },
-    en: { title: 'The model doesn’t stand trial', body: 'You can delegate writing, analysis and suggestions to a model. You can’t delegate the accountability.' } },
-  { date: '2026-05-12', lang: 'en',
-    he: { title: 'Intelligent Static', body: 'מעבר לוויכוח SSG מול דינמי: ריענון אטומי של המטמון עם Payload 3, ונתונים שנשארים מאחורי "מגן סטטי".' },
-    en: { title: 'Intelligent Static', body: 'Beyond SSG vs. dynamic: atomic cache revalidation with Payload 3, and data that stays behind a “static shield”.' } },
+  { date: '2026-10-27', lang: 'he', url: 'https://www.linkedin.com/feed/update/urn:li:activity:7520714045428092928/',
+    he: { title: 'Claude ו-Gemini מאיירים את הדף היומי', body: 'בדף צמח כל סוגיה מקבלת עזרים חזותיים. איך שני מודלים עובדים יחד כדי להפוך תיאור בגמרא לאיור.' },
+    en: { title: 'Claude and Gemini illustrate the Daf', body: 'On daf.tsemach.dev every passage gets visual aids. How two models work together to turn a Gemara description into an illustration.' } },
 ];
 export const notesUrl = 'https://www.linkedin.com/in/tsemach-hadad/recent-activity/all/';
 
 // הטלוויזיה במסך הפתיחה: מה מתחלף עליה, לפי הסדר
-export const tvPlaylist = ['shoot', 'river', 'tag', 'atari', 'xonix', 'daf', 'luach'];
+export const tvPlaylist = ['shoot', 'river', 'tag', 'atari', 'xonix', 'makeitdos', 'daf', 'luach'];
 
 export const payloadPr = 'https://github.com/payloadcms/payload/pull/10807';
 
@@ -252,7 +284,7 @@ export const t = {
     careerIntro: 'שלושים שנה של מערכות שמשרתות מיליונים, ועוד עשר לפני כן מול המסך הכחול.',
     level: 'LEVEL',
     notesHeading: 'כתבתי',
-    notesIntro: 'מחשבות על ארכיטקטורה, AI ומה שביניהם. הפוסטים המלאים ב-LinkedIn.',
+    notesIntro: 'מחשבות על ארכיטקטורה, AI ומה שביניהם. הפוסטים המלאים ב-LinkedIn ובפייסבוק.',
     notesMore: 'לכל הפוסטים ב-LinkedIn',
     notesLangHe: 'בעברית', notesLangEn: 'באנגלית',
     skillsLabel: 'תחומי התמחות',
@@ -298,7 +330,7 @@ export const t = {
     careerIntro: 'Thirty years of systems that serve millions, and ten more before that in front of the blue screen.',
     level: 'LEVEL',
     notesHeading: 'Writing',
-    notesIntro: 'Thoughts on architecture, AI and what’s in between. Full posts on LinkedIn.',
+    notesIntro: 'Thoughts on architecture, AI and what’s in between. Full posts on LinkedIn and Facebook.',
     notesMore: 'All posts on LinkedIn',
     notesLangHe: 'in Hebrew', notesLangEn: 'in English',
     skillsLabel: 'Areas of expertise',
