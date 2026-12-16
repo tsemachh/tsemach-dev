@@ -83,7 +83,6 @@ function page(L) {
     url: site.origin,
     jobTitle: L.lang === 'he' ? 'ארכיטקט ראשי' : 'Chief Architect',
     knowsAbout: ['Payload CMS', 'Headless CMS', 'JAMstack', 'Front-end architecture', 'Developer Experience'],
-    worksFor: { '@type': 'Organization', name: 'Shefing', url: site.shefing },
     homeLocation: { '@type': 'Place', name: L.lang === 'he' ? 'ירושלים' : 'Jerusalem' },
     sameAs: [site.github, site.linkedin].filter(Boolean),
   });

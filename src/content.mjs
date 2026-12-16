@@ -214,9 +214,9 @@ export const career = [
   { level: 3, years: { he: '2018–2022', en: '2018–2022' },
     he: { title: 'ביטוח לאומי · ארכיטקט פתרונות', body: 'העברתי את "תבל" למיקרו-שירותים עם Spring Boot וענן, למערכת שמשרתת מיליוני אזרחים, ושיניתי את חוויית הפיתוח של יותר מ-100 מפתחים.' },
     en: { title: 'National Insurance Institute · Solutions architect', body: 'Moved Tevel to microservices with Spring Boot and the cloud, serving millions of citizens, and changed the developer experience for over 100 developers.' } },
-  { level: 4, years: { he: '2022–היום', en: '2022–now' },
+  { level: 4, years: { he: '2022–2026', en: '2022–2026' },
     he: { title: 'שפינג · ארכיטקט ראשי', body: 'פלטפורמות תוכן וארגוניות ללקוחות, מהרעיון ועד הייצור. ארכיטקטורת מוצר אבטחה (IAST) בענן, תרומה לקוד של Payload, מערכת ארכוב Web ארגונית מאפס, וחניכת ג׳וניורים.' },
-    en: { title: 'Shefing · Chief Architect', body: 'Enterprise and content platforms for clients, from concept to production. architecture of a cloud security (IAST) product, contributions to Payload, a corporate web-archiving system built from nothing, and mentoring juniors.' } },
+    en: { title: 'Shefing · Chief Architect', body: 'Enterprise and content platforms for clients, from concept to production. Architecture of a cloud security (IAST) product, contributions to Payload, a corporate web-archiving system built from nothing, and mentoring juniors.' } },
 ];
 
 // מה שכתבתי ב-LinkedIn
@@ -262,18 +262,18 @@ export const payloadPr = 'https://github.com/payloadcms/payload/pull/10807';
 export const t = {
   he: {
     lang: 'he', dir: 'rtl', path: '/',
-    title: 'צמח חדד – ארכיטקט ראשי בשפינג',
-    description: 'צמח חדד, הארכיטקט הראשי של שפינג. Headless CMS ו-Payload, ארכיטקטורת Front End וחוויית מפתחים. 40 שנה של קוד, מה-800XL ועד סוכני AI.',
+    title: 'צמח חדד – ארכיטקט ראשי ו-Tech Lead',
+    description: 'צמח חדד, ארכיטקט ראשי ו-Tech Lead שעובד hands-on. Headless CMS ו-Payload, ארכיטקטורת Front End וחוויית מפתחים. 40 שנה של קוד, מה-800XL ועד סוכני AI.',
     skip: 'דילוג לתוכן',
     skipIntro: 'דילוג על הפתיח',
     name: 'צמח חדד',
     nameParts: ['צמח', 'ח', 'דד'], // ח המשותפת: בפתיח השם מתמזג ל"צמחדד"
     ogTitle: 'צמח חדד',
-    ogDescription: 'ארכיטקט ראשי בשפינג, מתמחה ב-Payload CMS, בארכיטקטורת Front End ובחוויית מפתחים. ארבעים שנה של קוד, מה-800XL ועד סוכני AI.',
+    ogDescription: 'ארכיטקט ראשי ו-Tech Lead שעובד hands-on, מתמחה ב-Payload CMS, בארכיטקטורת Front End ובחוויית מפתחים. ארבעים שנה של קוד, מה-800XL ועד סוכני AI.',
     tagline: 'ארבעים שנה של קוד, מ-800XL ועד סוכני AI.',
     about: [
       'אני קם כל בוקר כדי לעשות טוב בעולם. טכנולוגיה ובנייה של דברים הן התשוקה שלי, ואני מכור לגרום לדברים לקרות, באיכות שאני דורש. אני מאמין בפשטות (<abbr title="Keep It Simple, Stupid">KISS</abbr>) ובקוד פתוח: לבנות הכי פשוט שאפשר, ולשתף עם כולם.',
-      'אני הארכיטקט הראשי של <a href="https://shefing.com">שפינג</a>, ומתכנת מאז שהמסך הכחול של ה-800XL אמר READY. אני מתמחה במערכות Headless CMS, ובעיקר ב-Payload CMS, בארכיטקטורת Front End ו-JAMstack ובחוויית המפתחים, לצד אבטחה ותשתיות ענן.',
+      'אני ארכיטקט ראשי ו-Tech Lead שעובד hands-on, עד לאחרונה הארכיטקט הראשי של <a href="https://shefing.com">שפינג</a>, ומתכנת מאז שהמסך הכחול של ה-800XL אמר READY. אני מתמחה במערכות Headless CMS, ובעיקר ב-Payload CMS, בארכיטקטורת Front End ו-JAMstack ובחוויית המפתחים, בסוכני AI, באבטחה ובתשתיות ענן.',
       'בשעות הפנאי אני בונה מחדש משחקים שגדלתי עליהם, וכלים קטנים לקהילה ולבית המדרש.',
       'נולדתי בתוניסיה וגר בירושלים. איש משפחה למופת, אבא מושלם :-)',
     ],
@@ -308,18 +308,18 @@ export const t = {
   },
   en: {
     lang: 'en', dir: 'ltr', path: '/en/',
-    title: 'Tsemach Hadad – Chief Architect at Shefing',
-    description: 'Tsemach Hadad, Chief Architect at Shefing. Headless CMS and Payload, front-end architecture and developer experience. Forty years of code, from the 800XL to AI agents.',
+    title: 'Tsemach Hadad – Hands-on Chief Architect & Tech Lead',
+    description: 'Tsemach Hadad, hands-on Chief Architect and Tech Lead. Headless CMS and Payload, front-end architecture and developer experience. Forty years of code, from the 800XL to AI agents.',
     skip: 'Skip to content',
     skipIntro: 'Skip intro',
     name: 'Tsemach Hadad',
     nameParts: ['Tsemach', 'H', 'adad'], // Tsemachadad
     ogTitle: 'Tsemach Hadad',
-    ogDescription: 'Chief Architect at Shefing, specializing in Payload CMS, front-end architecture and developer experience. Forty years of code, from the 800XL to AI agents.',
+    ogDescription: 'Hands-on Chief Architect and Tech Lead, specializing in Payload CMS, front-end architecture and developer experience. Forty years of code, from the 800XL to AI agents.',
     tagline: 'Forty years of code, from the 800XL to AI agents.',
     about: [
       'I wake up every morning to do some good in the world. I’m passionate about technology and building things, and addicted to making them happen, at the quality I demand. I believe in simplicity (<abbr title="Keep It Simple, Stupid">KISS</abbr>) and open source: build it as simple as possible, and share it with everyone.',
-      'I’m the Chief Architect at <a href="https://shefing.com">Shefing</a>, and I’ve been programming since the 800XL’s blue screen first said READY. I specialize in headless CMS, especially Payload CMS, front-end and JAMstack architecture, and developer experience, along with security and cloud infrastructure.',
+      'I’m a hands-on Chief Architect and Tech Lead, until recently Chief Architect at <a href="https://shefing.com">Shefing</a>, and I’ve been programming since the 800XL’s blue screen first said READY. I specialize in headless CMS, especially Payload CMS, front-end and JAMstack architecture, and developer experience, along with AI agents, security and cloud infrastructure.',
       'In my spare time I rebuild the games I grew up with, and small tools for my community and for Torah study.',
       'Born in Tunisia, living in Jerusalem. Family man.',
     ],
