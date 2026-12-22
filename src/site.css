@@ -247,6 +247,10 @@ main > section { max-width: 72rem; margin-inline: auto; padding-block: clamp(3.5
 main > section:first-of-type { border-top: 0; }
 main > section { scroll-margin-top: 4.5rem; }
 
+/* פתוח לתפקיד הבא */
+.open-to { max-width: 72rem; margin: 2.5rem auto 0; padding: 1rem 1.25rem; border: 1px solid var(--line); border-inline-start: 4px solid var(--amber); font-weight: 600; }
+.open-to a { white-space: nowrap; margin-inline-start: .5rem; }
+
 /* ───────── סרגל הפרקים: נדבק למעלה אחרי המסך הכחול ───────── */
 .sections {
   position: sticky; top: 0; z-index: 5;

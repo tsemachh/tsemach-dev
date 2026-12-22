@@ -6,6 +6,7 @@ export const site = {
   email: 'me@tsemach.dev',
   shefing: 'https://shefing.com',
   source: 'https://github.com/tsemachh/tsemach-dev',
+  cv: '/Tsemach_Hadad_CV.pdf',
 };
 
 export const projects = [
@@ -271,6 +272,8 @@ export const t = {
     ogTitle: 'צמח חדד',
     ogDescription: 'ארכיטקט ראשי ו-Tech Lead שעובד hands-on, מתמחה ב-Payload CMS, בארכיטקטורת Front End ובחוויית מפתחים. ארבעים שנה של קוד, מה-800XL ועד סוכני AI.',
     tagline: 'ארבעים שנה של קוד, מ-800XL ועד סוכני AI.',
+    openTo: 'פתוח לתפקיד הבא: ארכיטקט או Principal, hands-on, בירושלים או במרכז.',
+    cvLabel: 'קורות חיים (PDF, באנגלית)',
     about: [
       'אני קם כל בוקר כדי לעשות טוב בעולם. טכנולוגיה ובנייה של דברים הן התשוקה שלי, ואני מכור לגרום לדברים לקרות, באיכות שאני דורש. אני מאמין בפשטות (<abbr title="Keep It Simple, Stupid">KISS</abbr>) ובקוד פתוח: לבנות הכי פשוט שאפשר, ולשתף עם כולם.',
       'אני ארכיטקט ראשי ו-Tech Lead שעובד hands-on, עד לאחרונה הארכיטקט הראשי של <a href="https://shefing.com">שפינג</a>, ומתכנת מאז שהמסך הכחול של ה-800XL אמר READY. אני מתמחה במערכות Headless CMS, ובעיקר ב-Payload CMS, בארכיטקטורת Front End ו-JAMstack ובחוויית המפתחים, בסוכני AI, באבטחה ובתשתיות ענן.',
@@ -317,6 +320,8 @@ export const t = {
     ogTitle: 'Tsemach Hadad',
     ogDescription: 'Hands-on Chief Architect and Tech Lead, specializing in Payload CMS, front-end architecture and developer experience. Forty years of code, from the 800XL to AI agents.',
     tagline: 'Forty years of code, from the 800XL to AI agents.',
+    openTo: 'Open to my next role: hands-on Architect or Principal, in Jerusalem or central Israel.',
+    cvLabel: 'CV (PDF)',
     about: [
       'I wake up every morning to do some good in the world. I’m passionate about technology and building things, and addicted to making them happen, at the quality I demand. I believe in simplicity (<abbr title="Keep It Simple, Stupid">KISS</abbr>) and open source: build it as simple as possible, and share it with everyone.',
       'I’m a hands-on Chief Architect and Tech Lead, until recently Chief Architect at <a href="https://shefing.com">Shefing</a>, and I’ve been programming since the 800XL’s blue screen first said READY. I specialize in headless CMS, especially Payload CMS, front-end and JAMstack architecture, and developer experience, along with AI agents, security and cloud infrastructure.',

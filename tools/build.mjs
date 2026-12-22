@@ -160,6 +160,8 @@ function page(L) {
     </ol>
   </nav>
 
+  <p class="open-to">${esc(L.openTo)} <a href="${site.cv}">${esc(L.cvLabel)}</a></p>
+
   <section class="about" id="about" aria-labelledby="about-h">
     <h2 id="about-h">${esc(L.aboutHeading)}</h2>
     <div class="about__text">
@@ -238,6 +240,7 @@ function page(L) {
     <ul class="links" role="list">
       <li><a href="${site.github}" rel="me">GitHub</a></li>
       ${linkedin}
+      <li><a href="${site.cv}">${esc(L.cvLabel)}</a></li>
     </ul>
   </section>
 </main>
